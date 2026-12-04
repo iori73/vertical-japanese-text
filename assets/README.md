@@ -6,6 +6,7 @@ The source of these images is the Figma file "Thumbnail/Icon" (`t1TmZXTMJG8QpnIy
 | フォルダ / Folder | 中身 / Contents |
 |---|---|
 | `publish/` | Figma Community にアップロードするファイル（英語版）: `icon-128.png`（128×128）、`cover.png`（1920×960）、`carousel1〜3.png`（1920×960）。デモ動画 `.mp4` もここに置く（git には入れない）。<br>Files to upload to Figma Community (English): icon, cover, carousel 1-3. The demo video goes here too (not tracked by git). |
+| `publish-bilingual/` | カルーセル 1〜3 の日英版（英語の見出しの下に日本語）。Community は 1 言語しか載せられないので、こちらを上げる案（2026-12-04）。Figma `1491:19` / `1491:98` / `1491:158`。<br>Bilingual carousel 1-3 (Japanese under each English line), Figma `1491:19` / `1491:98` / `1491:158`. |
 | `publish-ja/` | カルーセルの日本語版。<br>Japanese versions of the carousel. |
 | `note/` | note・Substack 用のカバー（1280×670、英語と日本語）。<br>Cover for note / Substack (1280x670, English and Japanese). |
 | `source/` | アイコンの 5 倍書き出し（`icon-640.png`）と、カバー用に動画から切り出した 2 枚（`video-block-*.png`）。<br>A 5x export of the icon, and the two crops from the demo video used on the cover. |
@@ -26,6 +27,9 @@ Section `1384:5875` holds three sections: Published `1384:5876`, Production `138
 | carousel 1〜3 1920×960, EN / JA | `1384:6201`, `1384:6277`, `1384:6334` / `1384:6383`, `1384:6459`, `1384:6516` |
 | note / Substack cover EN / JA (1280×670) → `note/` | `1384:5996` / `1384:6095` |
 | 状況メモ / status memo | `1384:6565` |
+
+2026-12-04: カルーセル 1・3 の図を、プラグインの実際の出力に合わせて直した（1 の 140px のブロックで「。」が列の先頭に来ていた。3 の「横向き」の列で年・月・日まで回っていた。漢数字の列が 2 つのモードを混ぜていた）。3 の「横向き」の列は新しいフレーム `1489:17`（英）/ `1489:25`（日）に作り直し、元のテキスト `1384:6371` / `1384:6553` は非表示で残している。<br>
+2026-12-04: Carousel 1 and 3 now match the plugin's real output (in 1, a 「。」 started a column in the 140px block; in 3, the rotated column also rotated 年/月/日, and the kanji column mixed two modes). The rotated column in 3 was rebuilt as frames `1489:17` (EN) / `1489:25` (JA); the old texts `1384:6371` / `1384:6553` are hidden, not deleted.
 
 **アーカイブ / Archive（`1384:6568`）のグループ**
 
