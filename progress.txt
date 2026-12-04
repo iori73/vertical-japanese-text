@@ -1,6 +1,11 @@
 # Progress — Vertical Japanese Text — Auto Reflow（旧名 Tategaki Flow）
 
-## 今の状況（2026-11-14。新しいセッションはここから読む）
+## 今の状況（2026-12-04。新しいセッションはここから読む）
+- **2026-12-04: Community で公開済み（live）。** Version 2（11/14）が通った。ユーザー 10 人。ポートフォリオの Figma Plugins ページに追加（iori73/portfolio#240）。
+- **2026-12-04: カルーセル 1・3 を、プラグインの実際の出力に合わせて直した**（紹介記事の検査で見つかった。詳しくは assets/README.md）。リポジトリの assets はこのブランチで差し替えた。**Community の掲載はまだ古い版**。差し替えるかは河野さんが決める（中身のある更新なので再審査になる）。
+- **残り:** 紹介記事（note・Substack）は portfolio-vertical-japanese-text のセッションで執筆中。Community のカルーセル 1・3 を差し替えるか決める。
+
+## 2026-11-14 時点の状況（履歴）
 - **場所:** このリポジトリ `~/dev/figma-plugin/new-repo-staging/vertical-japanese-text`（GitHub iori73/vertical-japanese-text）。旧フォルダ `~/dev/figma-plugin/tategaki-flow` は改名前のもので、記録が 10/23 で止まっている。使わない。
 - **Figma Community:** プラグイン ID 1697276030514744426（https://www.figma.com/community/plugin/1697276030514744426 ）。10/28 に申請し、13 営業日たっても In review のまま。
 - **11/14 にやったこと:** 新しいアイコン・カバー・カルーセル 3 枚・30 秒版のデモ動画で更新を出した。Figma サポートに問い合わせ、チケット #2262076 として受付済み（https://help.figma.com/hc/requests/2262076 。返事は iori730002204294@gmail.com に届く）。

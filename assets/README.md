@@ -27,6 +27,9 @@ Section `1384:5875` holds three sections: Published `1384:5876`, Production `138
 | note / Substack cover EN / JA (1280×670) → `note/` | `1384:5996` / `1384:6095` |
 | 状況メモ / status memo | `1384:6565` |
 
+2026-12-04: カルーセル 1・3 の図を、プラグインの実際の出力に合わせて直した（1 の 140px のブロックで「。」が列の先頭に来ていた。3 の「横向き」の列で年・月・日まで回っていた。漢数字の列が 2 つのモードを混ぜていた）。3 の「横向き」の列は新しいフレーム `1489:17`（英）/ `1489:25`（日）に作り直し、元のテキスト `1384:6371` / `1384:6553` は非表示で残している。<br>
+2026-12-04: Carousel 1 and 3 now match the plugin's real output (in 1, a 「。」 started a column in the 140px block; in 3, the rotated column also rotated 年/月/日, and the kanji column mixed two modes). The rotated column in 3 was rebuilt as frames `1489:17` (EN) / `1489:25` (JA); the old texts `1384:6371` / `1384:6553` are hidden, not deleted.
+
 **アーカイブ / Archive（`1384:6568`）のグループ**
 
 | グループ / Group | 中身 / Contents |
