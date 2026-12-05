@@ -5,7 +5,8 @@
 - **記事用の図**（2026-12-05 に新しく作った）: Figma「Thumbnail/Icon」のセクション「記事用の図（note・2026-12-05）」1497:17。参考資料37枚の実物（1502:17）・参考資料→案A〜E→公開版の流れ（1497:18）・カバーの版（1504:616）・アイコンの版（1504:17）・デモ動画の4場面（1504:804）。見出しやラベルは付けない。参考資料の画像は引用として使い、記事末尾に「参考資料の出典」（37枚の作者・リンク・ライセンス）を載せた（河野さんの判断）。
 - **カルーセル1の日英版**: タイトルの「、」を取った（「高さを引くと列が折り返す」、Figma 1491:96）。`assets/publish-bilingual/carousel1-bilingual.png` を差し替えた。**Community の掲載はまだ「、」ありの版**。差し替えは河野さん。
 - **Medium（英語）版の下書きができた（2026-12-05）**: https://medium.com/p/5b43b69cf048/edit 。タイトル「Vertical Japanese Text in Figma | Drag the Height and the Columns Reflow」、本文・見出し8・図10枚（英語の図・ALT・キャプション日英）・出典の節まで入力し「Saved」を確認。**Publish は河野さん**（タグ・公開設定もそこで）。デモ動画の4場面の図は日本語の字幕を含む（英語のみに作り直すかは河野さんが決める）。原稿は ai-ops の `output/medium/2026-12-04-vertical-japanese-text.final.md`。
-- **残り:** Medium を公開する（河野さん）。Community のカルーセル1を差し替えるか決める。
+- **2026-12-05: Medium（英語）版を公開した**（河野さんの指示で Claude が Publish）: https://medium.com/@iori73/vertical-japanese-text-in-figma-drag-the-height-and-the-columns-reflow-5b43b69cf048 。トピック Figma / Figma Plugin / Typography / Japanese / Claude Code。購読者への通知はオフのまま。
+- **残り:** Community のカルーセル1を差し替えるか決める（河野さん）。Community のカルーセル1を差し替えるか決める。
 - Font Sense の紹介記事は、別のセッション（progress file git history）が同じ水準で作る。
 
 ## 2026-12-04 時点の状況（履歴）
