@@ -1,13 +1,13 @@
 # Progress — Vertical Japanese Text — Auto Reflow（旧名 Tategaki Flow）
 
-## 今の状況（2026-12-09。新しいセッションはここから読む）
+## 今の状況（2026-12-10。新しいセッションはここから読む）
 - **このプラグインの作業は、ほぼ終わり。** 公開済み（live）、ユーザー12人。紹介記事は note・Medium とも公開、LinkedIn にも投稿済み（リンクは下）。
 - **2026-12-07: PR #12（記事公開までの記録）を河野さんがマージ。**
 - **2026-12-09: ポートフォリオに紹介記事のリンクを付けた**（iori73/portfolio、河野さんがマージ）。https://iori-kawano.vercel.app/jp/work/figma-plugins
   - #272: 各プラグインのカードに「紹介記事」の行（note・Medium のロゴ付き）。データは components/work/figma-plugins/pluginData.ts の `articles`
-  - #277: PPTX to Figma（note）と Perfect Markdown（note・Medium）の記事も追加。ロゴは見た目でそろえた（note 1.04em・Medium 0.86em。Medium の切れた「Me」は今の公式のロゴで、欠けではない）
+  - #277: PPTX to Figma（note）と Perfect Markdown（note・Medium）の記事も追加。ロゴは見た目でそろえた（#283 で note 0.92em・Medium 0.96em に直した。描かれた高さが 13.8px / 14.4px でそろう。Medium の切れた「Me」は今の公式のロゴで、欠けではない）
   - #278: Font Sense を一覧の6枚目に入れ、「審査中」の印。COMING SOON の枠は消した。Font Sense の審査が通ったら pluginData.ts の `status: 'coming-soon'` を消す（Community のページが 404 でないのを先に確かめる）
-  - #276 / #279: 記録だけ。Figma portfolio_v6（r9AUm9XA7iTNGCdpVAQW7U）の Figma Plugins の枠は本番から撮り直し済み（JP PC 710:1918・SP 711:1918、EN PC 712:12・SP 713:12）
+  - #276 / #279 / #289: 記録だけ。Figma portfolio_v6（r9AUm9XA7iTNGCdpVAQW7U）の Figma Plugins の枠は本番から撮り直し済み（JP PC 726:1918・SP 727:1918、EN PC 728:12・SP 729:12）
 - **残り（河野さんの判断）:** Community のカルーセル1を「、」なしの版（assets/publish-bilingual/carousel1-bilingual.png）に差し替えるか。日本語の中の英語の前に半角スペースを入れるか（未決）。
 - Font Sense の紹介記事は、別のセッション（progress file git history）が作っている。note・Medium の下書きは入力済み、公開は審査が通ってから。
 
